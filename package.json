@@ -1,0 +1,12 @@
+{
+  "name": "audio-dsp-kit",
+  "version": "0.1.0",
+  "description": "框架無關的 Web Audio DSP — 5-band 等化器（22 預設）+ 音效（立體聲寬度/單聲道/混響）+ 音量增益。零依賴、注入 AudioContext，套到任何 <audio>/<video>。",
+  "main": "index.js",
+  "scripts": {
+    "example": "node example.js"
+  },
+  "keywords": ["web-audio", "equalizer", "audio-effects", "dsp", "reverb", "gain", "stereo-width", "zero-dependency", "等化器", "音效"],
+  "author": "Jeffrey0117",
+  "license": "MIT"
+}
