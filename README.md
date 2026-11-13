@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.svg" width="96" height="96" alt="audio-dsp-kit logo">
+</p>
+
 # audio-dsp-kit 🎚️
 
 **框架無關的 Web Audio DSP。** 5-band 等化器（22 組預設）+ 音效（立體聲寬度 / 單聲道 / 混響）+ 音量增益，一個檔搞定。
